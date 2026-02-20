@@ -1,0 +1,5 @@
+print("My full name is Isobek Bolbekov.")
+print("I am 18 years old.")
+print("I am good at sleeping skill.")
+print("My nickname is iamisomuslim or Engineer.")
+print("My favourite colour is green and dark blue.")
